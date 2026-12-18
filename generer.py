@@ -7,7 +7,7 @@ body{margin:0;min-height:100dvh;display:grid;place-items:center;background:#141e
 main{padding:2rem;max-width:28rem}h1{color:#c49c4a;font-size:1.7rem;line-height:1.2}p{font-size:1.05rem;line-height:1.5}"""
 for k, url in L.items():
     os.makedirs(os.path.join(D, k), exist_ok=True)
-    fam = "Le Diable prépare son explication." if k.startswith("a") else "La fin du jeu se révélera bientôt."
+    fam = "L'Oracle Michard consulte les astres." if k.startswith("a") else "La fin du jeu se révélera bientôt."
     if url:
         u = html.escape(url, quote=True)
         body = f'<meta http-equiv="refresh" content="0;url={u}"><script>location.replace("{u}")</script></head><body><main><p><a href="{u}">Voir la vidéo</a></p></main>'
